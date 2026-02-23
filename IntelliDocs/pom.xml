@@ -9,7 +9,7 @@
 		<relativePath/>
 	</parent>
 
-	<groupId>com.milind</groupId>
+	<groupId>com.devansh</groupId>
 	<artifactId>docintel</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>docintel-backend</name>
